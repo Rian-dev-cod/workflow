@@ -1,0 +1,52 @@
+### Maven ###
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### Java ###
+*.class
+*.log
+*.ctxt
+
+### Spring Boot ###
+*.jar
+*.war
+*.ear
+
+### IDE - IntelliJ ###
+.idea/
+*.iml
+*.iws
+out/
+
+### VS Code ###
+.vscode/
+
+### Eclipse ###
+.project
+.classpath
+.settings/
+
+### Logs ###
+logs/
+*.log
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Temporary Files ###
+*.swp
+*.tmp
+*.bak
+
+### Node (caso tenha frontend junto) ###
+node_modules/
+
+### Env Files ###
+.env
+.env.local
+
+### Database ###
+*.sql
+*.db
+*.sqlite
